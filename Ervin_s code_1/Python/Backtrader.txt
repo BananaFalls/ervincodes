@@ -1,0 +1,85 @@
+import backtrader as bt
+import backtrader.analyzers as btanalyzers
+import matplotlib
+import backtrader.feeds as btfeeds
+from datetime import datetime
+
+
+class MaCrossStrategy(bt.Strategy):
+    params = (
+        ('fast_length', 5),
+        ('slow_length', 25)
+    )
+    
+    def __init__(self):
+        ma_fast = bt.ind.SMA(period = self.params.fast_length)
+        ma_slow = bt.ind.SMA(period = self.params.slow_length)
+        
+        self.crossover = bt.ind.CrossOver(ma_fast, ma_slow)
+        
+    def next(self):
+        if not self.position:
+            if self.crossover > 0:
+                self.buy()
+        elif self.crossover < 0:
+            self.close()
+
+
+cerebro = bt.Cerebro()
+
+
+data = btfeeds.YahooFinanceCSVData(dataname='AAPL.csv')
+cerebro.adddata(data)
+
+
+cerebro.addstrategy(MaCrossStrategy)
+
+cerebro.broker.setcash(100000.0)
+
+cerebro.addsizer(bt.sizers.PercentSizer, percents = 10)
+
+cerebro.addanalyzer(btanalyzers.SharpeRatio, _name = "sharpe")
+cerebro.addanalyzer(btanalyzers.Returns, _name = "returns")
+cerebro.addanalyzer(btanalyzers.Transactions, _name = "trans")
+
+back = cerebro.run()
+
+
+cerebro.broker.getvalue()
+
+
+back[0].analyzers.sharpe.get_analysis()
+
+back[0].analyzers.sharpe.get_analysis()
+
+back[0].analyzers.trans.get_analysis()
+
+____________________________________________________________
+
+
+# -*- coding: utf-8 -*-
+"""
+Created on Tue Jul  5 12:55:53 2022
+
+@author: Jeremyojy
+"""
+!pip uninstall matplotlib
+!pip list
+!pip install matplotlib==3.2.2
+#%%
+import backtrader as bt
+import datetime
+import yfinance as yf
+
+#%%
+cerebro = bt.Cerebro()
+#%%
+df = yf.download('AAPL', period ='max')
+#%%
+feed = bt.feeds.PandasData(dataname=df)
+#%%
+cerebro.adddata(feed)
+#%%
+cerebro.run()
+#%%
+cerebro.plot()

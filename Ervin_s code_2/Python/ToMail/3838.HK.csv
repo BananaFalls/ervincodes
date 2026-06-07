@@ -1,0 +1,58 @@
+,Item,31-Dec-2019,30-Jun-2020,31-Dec-2020,30-Jun-2021,31-Dec-2021
+0,Sales/Revenue  Sales/Revenue,4320000000.0,4250000000.0,5770000000.0,6840000000.0,7190000000.0
+1,Sales Growth  Sales Growth,-,-1.61%,35.82%,18.53%,5.12%
+2,Cost of Goods Sold (COGS) incl. D&A  Cost of Goods Sold (COGS) incl. D&A,4099999999.9999995,3950000000.0,5470000000.0,6390000000.0,6540000000.0
+3,COGS Growth  COGS Growth,-,-3.62%,38.49%,16.80%,2.37%
+4,COGS excluding D&A  COGS excluding D&A,3990000000.0,3810000000.0,5320000000.0,6230000000.0,6380000000.0
+5,Depreciation & Amortization Expense  Depreciation & Amortization Expense,108460000.0,134670000.0,147570000.0,155010000.0,157420000.0
+6,Depreciation  Depreciation,108460000.0,134670000.0,147570000.0,155010000.0,157420000.0
+7,Amortization of Intangibles  Amortization of Intangibles,-,-,-,-,-
+8,Gross Income  Gross Income,221270000.0,300020000.0,301830000.0,452390000.0,650950000.0
+9,Gross Income Growth  Gross Income Growth,-,35.59%,0.61%,49.88%,43.89%
+10,,-,-,-,-,9.05%
+11,SG&A Expense  SG&A Expense,196540000.0,185590000.0,189610000.0,220900000.0,378190000.0
+12,SGA Growth  SGA Growth,-,-5.57%,2.16%,16.50%,71.21%
+13,Research & Development  Research & Development,15070000.0,14470000.0,18070000.0,27130000.0,214280000.0
+14,Other SG&A  Other SG&A,181480000.0,171130000.0,171540000.0,193770000.0,163920000.0
+15,Other Operating Expense  Other Operating Expense,5020000.0,6590000.0,4179999.9999999995,3900000.0,2520000.0
+16,Unusual Expense  Unusual Expense,(365.18K),4190000.0000000005,3120000.0,-,3340000.0
+17,,365.18K,4190000.0000000005,3120000.0,-,3340000.0
+18,Non Operating Income/Expense  Non Operating Income/Expense,15670000.0,4130000.0,302.09K,2450000.0,42840000.0
+19,Non-Operating Interest Income  Non-Operating Interest Income,9040000.0,9040000.0,7880000.0,2000000,7730000.0
+20,Equity in Affiliates (Pretax)  Equity in Affiliates (Pretax),-,-,-,-,-
+21,Interest Expense  Interest Expense,1560000.0,4010000.0,1950000.0,6720000.0,1820000.0
+22,Interest Expense Growth  Interest Expense Growth,-,157.35%,-51.31%,243.82%,-72.89%
+23,Gross Interest Expense  Gross Interest Expense,1560000.0,4010000.0,1950000.0,6720000.0,1820000.0
+24,Interest Capitalized  Interest Capitalized,-,-,-,-,-
+25,Pretax Income  Pretax Income,85300000.0,153290000.0,151400000.0,263640000.0,353140000.0
+26,Pretax Income Growth  Pretax Income Growth,-,79.71%,-1.24%,74.14%,33.95%
+27,,-,-,-,-,4.91%
+28,Income Tax  Income Tax,17000000,29320000.0,43060000.0,54010000.0,77040000.0
+29,Income Tax - Current Domestic  Income Tax - Current Domestic,-,-,-,-,-
+30,Income Tax - Current Foreign  Income Tax - Current Foreign,-,-,-,-,-
+31,Income Tax - Deferred Domestic  Income Tax - Deferred Domestic,-,-,-,-,-
+32,Income Tax - Deferred Foreign  Income Tax - Deferred Foreign,-,-,-,-,-
+33,Income Tax Credits  Income Tax Credits,-,-,-,-,-
+34,Equity in Affiliates  Equity in Affiliates,-,-,-,-,-
+35,Other After Tax Income (Expense)  Other After Tax Income (Expense),-,-,-,-,-
+36,Consolidated Net Income  Consolidated Net Income,68300000.0,123980000.0,108340000.0,209640000.0,276100000.0
+37,,3110000.0,10620000.0,8340000.0,30580000.0,38430000.0
+38,Net Income  Net Income,65190000.0,113350000.0,100000000,179060000.0,237680000.0
+39,Net Income Growth  Net Income Growth,-,73.87%,-11.78%,79.06%,32.74%
+40,,-,-,-,-,3.31%
+41,Extraordinaries & Discontinued Operations  Extraordinaries & Discontinued Operations,-,-,-,-,-
+42,Extra Items & Gain/Loss Sale Of Assets  Extra Items & Gain/Loss Sale Of Assets,-,-,-,-,-
+43,Cumulative Effect - Accounting Chg  Cumulative Effect - Accounting Chg,-,-,-,-,-
+44,Discontinued Operations  Discontinued Operations,-,-,-,-,-
+45,Net Income After Extraordinaries  Net Income After Extraordinaries,65190000.0,113350000.0,100000000,179060000.0,237680000.0
+46,Preferred Dividends  Preferred Dividends,-,-,-,-,-
+47,Net Income Available to Common  Net Income Available to Common,65190000.0,113350000.0,100000000,179060000.0,237680000.0
+48,,0.01,0.02,0.02,0.03,0.04
+49,,-,73.39%,-11.64%,79.04%,32.78%
+50,,6000000000,6000000000,6000000000,5990000000.0,5990000000.0
+51,EPS (Diluted)  EPS (Diluted),0.01,0.02,0.02,0.03,0.04
+52,EPS (Diluted) Growth  EPS (Diluted) Growth,-,73.39%,-11.64%,79.04%,32.78%
+53,Diluted Shares Outstanding  Diluted Shares Outstanding,6000000000,6000000000,6000000000,5990000000.0,5990000000.0
+54,,138200000.0,242510000.0,255610000.0,382590000.0,427650000.0
+55,,-,75.47%,5.40%,49.68%,11.78%
+56,,-,-,-,-,5.95%

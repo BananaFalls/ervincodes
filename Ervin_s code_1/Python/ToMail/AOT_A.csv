@@ -1,0 +1,58 @@
+,Item,2018,2019,2020,2021,2022
+0,Sales/Revenue  Sales/Revenue,60540000000.0,62780000000.0,31180000000.0,7090000000.0,16559999999.999998
+1,Sales Growth  Sales Growth,-,3.71%,-50.34%,-77.27%,133.71%
+2,,27230000000.0,29800000000.0,23440000000.0,22720000000.0,24810000000.0
+3,COGS Growth  COGS Growth,-,9.42%,-21.33%,-3.08%,9.20%
+4,COGS excluding D&A  COGS excluding D&A,21590000000.0,23950000000.0,18000000000,13690000000.0,15880000000.0
+5,Depreciation & Amortization Expense  Depreciation & Amortization Expense,5640000000.0,5850000000.0,5440000000.0,9030000000.0,8930000000.0
+6,Depreciation  Depreciation,5560000000.0,5770000000.0,5340000000.0,8880000000.0,8740000000.0
+7,Amortization of Intangibles  Amortization of Intangibles,79060000.0,85400000.0,105150000.0,149970000.0,190520000.0
+8,Gross Income  Gross Income,33310000000.000004,32990000000.000004,7740000000.0,-15630000000.0,-8250000000.0
+9,Gross Income Growth  Gross Income Growth,-,-0.96%,-76.54%,-302.00%,47.24%
+10,,-,-,-,-,-49.80%
+11,SG&A Expense  SG&A Expense,2440000000.0,2650000000.0,2610000000.0,1550000000.0,2160000000.0
+12,SGA Growth  SGA Growth,-,8.64%,-1.58%,-40.59%,39.55%
+13,Research & Development  Research & Development,-,-,-,-,-
+14,Other SG&A  Other SG&A,2440000000.0,2650000000.0,2610000000.0,1550000000.0,2160000000.0
+15,Other Operating Expense  Other Operating Expense,158130000.0,137230000.0,-,-,-
+16,Unusual Expense  Unusual Expense,82130000.0,-427280000.0,669890000.0,831390000.0,698860000.0
+17,,30630000000.0,30630000000.0,4460000000.0,-18010000000.0,-11110000000.0
+18,Non Operating Income/Expense  Non Operating Income/Expense,493140000.0,502030000.0,528700000.00000006,206530000.0,125530000.0
+19,Non-Operating Interest Income  Non-Operating Interest Income,1020000000.0,1170000000.0,990890000.0,233250000.0,47320000.0
+20,,-,-,-,-,-
+21,Interest Expense  Interest Expense,1020000000.0,814530000.0,646200000.0,2970000000.0,2930000000.0
+22,Interest Expense Growth  Interest Expense Growth,-,-19.84%,-20.67%,360.07%,-1.45%
+23,Gross Interest Expense  Gross Interest Expense,1020000000.0,814530000.0,646200000.0,2970000000.0,2930000000.0
+24,Interest Capitalized  Interest Capitalized,-,-,-,-,-
+25,Pretax Income  Pretax Income,31130000000.0,31480000000.0,5340000000.0,-20540000000.0,-13860000000.0
+26,Pretax Income Growth  Pretax Income Growth,-,1.15%,-83.05%,-484.98%,32.52%
+27,,-,-,-,-,-83.72%
+28,,5900000000.0,6390000000.0,1040000000.0,-4170000000.0,-2890000000.0
+29,,6130000000.0,6680000000.0,1140000000.0,-59280000.0,29760000.0
+30,,-,-,-,-,-
+31,,-225950000.0,-288530000.0,-106380000.0,-4110000000.0000005,-2920000000.0
+32,,-,-,-,-,-
+33,,-,-,-,-,-
+34,Equity in Affiliates  Equity in Affiliates,-,-,-2990.0,-91990.0,-178540.0
+35,,-,-,-,-,-
+36,Consolidated Net Income  Consolidated Net Income,25220000000.0,25100000000.0,4300000000.0,-16370000000.000002,-10980000000.0
+37,,53900000.0,69180000.0,-22140000.0,-49850000.0,111800000.0
+38,Net Income  Net Income,25170000000.0,25030000000.0,4320000000.0,-16320000000.0,-11090000000.0
+39,Net Income Growth  Net Income Growth,-,-0.57%,-82.74%,-477.77%,32.07%
+40,,-,-,-,-,-66.96%
+41,Extraordinaries & Discontinued Operations  Extraordinaries & Discontinued Operations,-,-,-,-,-
+42,Extra Items & Gain/Loss Sale Of Assets  Extra Items & Gain/Loss Sale Of Assets,-,-,-,-,-
+43,Cumulative Effect - Accounting Chg  Cumulative Effect - Accounting Chg,-,-,-,-,-
+44,Discontinued Operations  Discontinued Operations,-,-,-,-,-
+45,Net Income After Extraordinaries  Net Income After Extraordinaries,25170000000.0,25030000000.0,4320000000.0,-16320000000.0,-11090000000.0
+46,Preferred Dividends  Preferred Dividends,-,-,-,-,-
+47,Net Income Available to Common  Net Income Available to Common,25170000000.0,25030000000.0,4320000000.0,-16320000000.0,-11090000000.0
+48,,1.76,1.75,0.3,,
+49,,-,-0.58%,-82.74%,-477.81%,32.06%
+50,,14290000000.0,14290000000.0,14290000000.0,14290000000.0,14290000000.0
+51,,1.76,1.75,0.3,,
+52,,-,-0.58%,-82.74%,-477.81%,32.06%
+53,Diluted Shares Outstanding  Diluted Shares Outstanding,14290000000.0,14290000000.0,14290000000.0,14290000000.0,14290000000.0
+54,,36350000000.0,36050000000.0,10570000000.0,-8150000000.0,-1480000000.0
+55,,-,-0.82%,-70.67%,-177.10%,81.90%
+56,,-,-,-,-,-8.91%
