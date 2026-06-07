@@ -1,0 +1,34 @@
+IBKR Virtual environment/ Version control instructions
+
+1. Create project folder then setup virtual environment --> virtualenv .venv 
+2. Activate virtual environment --> .venv\scripts\activate
+3. cd "C:\TWS API\source\pythonclient"
+4. Download ibapi into virtual env --> python setup.py install
+5. Remember to include .gitignore file -> Use terminal to create 'nul' file
+
+Syncing to GitHub
+1. Create new repository in GitHub
+2. Commit to local Git repository
+--> In command prompt, type the following:
+2a. git init
+2b. git add .
+2c. git commit -m "Initial commit"
+3. Connect local repository to GitHub -> git remote add origin <repository url>
+4. Check what the branch's name is -> git branch
+4a. Rename branch to 'main' if necessary -> git branch -m master main
+4. Push to Github -> git push -u origin main
+
+Syncing repository on another device
+1. Navigate to intended folder on terminal
+2. Clone repository -> git clone <repository url from github account>
+
+Check which is the latest git version
+1. Navigate to local project directory 
+2. Check status of local repository -> git status
+3. Double check the repositry log
+3a. git fetch origin -> Just fetches the data from GitHub, does not change any files
+3b. git log -> Check commit hashes between local repository and remote repository
+3c. See last hash of local repository -> git rev-parse HEAD
+3d. See last hash of remote repository -> git rev-parse origin/main # Change as necessary if branch name different
+4. Show differences (if any) -> git diff origin/master..master
+5. Pull remote repository -> git pull origin master

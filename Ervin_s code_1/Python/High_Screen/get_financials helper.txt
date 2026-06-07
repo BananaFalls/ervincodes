@@ -1,0 +1,38 @@
+marketCap --> suffix | summary
+heldPercentInsiders --> pct | key_statistics
+financialCurrency | financial_data
+volume --> suffix | summary
+averageDailyVolume10Day --> suffix | summary
+three_month_avg_daily_volume --> suffix
+
+trailingAnnualDividendRate --> str + currency | summary
+trailingAnnualDividendYield --> pct | summary
+dividendRate --> str + currency div | summary
+dividendYield --> pct | summary
+payoutRatio --> pct | summary
+
+trailingEps --> str + currency | key_statistics
+forwardEps --> str + currency | key_statistics
+trailingPE --> ratio | summary
+forwardPE --> ratio | summary
+pegRatio --> ratio | key_statistics
+priceToBook --> ratio | key_statistics
+
+enterpriseToEbitda --> ratio | key_statistics
+returnOnAssets --> pct | financial_data
+returnOnEquity --> pct | financial_data
+totalCash --> suffix | financial_data
+totalDebt --> suffix | financial_data
+
+## Others
+get_stock_profile_data --> Industry, Sector, Website, Long Biz summary
+get_financial_data --> FCF
+get_summary --> Avg volume, 5Y Avg Div Yield
+get_stock_quote_type_data --> Long name
+get_historical_price_data --> Events data (dividends/ splits)
+
+# Want Info
+- Last earnings date
+- Div/Op CF
+- TradingView Earnings
+- Sector/ Industry

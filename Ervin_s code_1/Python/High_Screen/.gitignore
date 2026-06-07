@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+earnings
+compiled_screens
+daily_csv
+price_charts
